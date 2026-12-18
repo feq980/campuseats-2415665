@@ -20,3 +20,15 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - What I asked for: i asked help with form validation and the fetch useEffect hoook.
 - What I kept, changed or rejected, and why: I kept the form input handler and adjusted the validation rules to match the lab sheet.
 - One thing the AI got wrong and how I fixed it: The AI forgot to check `res.ok` on the fetch request. I fixed it by adding the `res.ok` check to catch server errors properly.
+
+## Week 4
+- Tool(s): Gemini
+- What I asked for: i ask for help in writing CartProvider.jxs in context and React Router configuration.
+- What I kept, changed or rejected, and why: I kept the state logic for the cart, but i've changed the router setup to match the project.
+- One thing the AI got wrong and how I fixed it: Gemini initially used old react-router-dom imports instead of required react-router package. i fixed it buy updating all the routers and import it manually.
+
+## Week 5
+- Tool(s): Deepseek
+- What I asked for:  help debugging a white screen after adding AuthProvider and protected routes, creating RegisterPage and finishing the login/logout TODOs.
+- What I kept, changed or rejected, and why: I kept the AuthProvider/useAuth context structure but fixed missing imports in App.jsx and created RegisterPage.jsx with the name field and 3-character validation.
+- it first pointed to a console.log in src/components/main.jsx instead of the real entry point src/main.jsx.

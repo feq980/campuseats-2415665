@@ -3,7 +3,7 @@
     "id": "2415665-kafe-panda",
     "name": "Panda",
     "location": "Mahallah Siddiq, Gombak",
-    "openHours": "7:00 am - 7:00 am",
+    "openHours": "10:00 am - 10:00 pm",
     "isOpen": true,
     "menu": [
       {
@@ -29,7 +29,7 @@
         "name": "Nasi Kandar",
         "description": "steamed rice served with fried chicken, egg and mix of variety of curry",
         "price": 8.0,
-        "category": "Bakery",
+        "category": "Rice",
         "available": true,
         "popular": true
       },
