@@ -4,7 +4,6 @@ import { useLocalStorage } from '../hooks/useLocalStorage.js'
 // Owns the cart and the orders, and shares them with every component inside it.
 export function CartProvider({ children }) {
   const [cart, setCart] = useLocalStorage('campuseats-cart', []) // { item, qty }
-  const [orders, setOrders] = useLocalStorage('campuseats-orders', [])
 
   function addToCart(item) {
     setCart((prev) => {
@@ -30,25 +29,13 @@ export function CartProvider({ children }) {
     )
   }
 
+  function clearCart() {
+  setCart([])
+  }
+
   function removeFromCart(itemId) {
     // TODO: copy your Week 3 handleRemove body here
     setCart((prev) => prev.filter((line) => line.item.id !== itemId))
-  }
-
-  function placeOrder(details) {
-    // details { name, mahallah, pickupTime } from Checkout Form
-    const order = {
-      id: `ord-${Date.now()}`,
-      createdAt: new Date().toISOString(),
-      ...details,
-      lines: cart,
-      total: cart.reduce((sum, line) => sum + line.item.price * line.qty, 0),
-    }
-    setOrders((prev) => [order, ...prev]) // newest first
-    
-    // TODO: empty the cart. Hint: setCart with an empty array
-    setCart([])
-    return order
   }
 
   const count = cart.reduce((sum, line) => sum + line.qty, 0)
@@ -58,13 +45,12 @@ export function CartProvider({ children }) {
 
   const value = {
     cart,
-    orders,
     count,
     total,
     addToCart,
     changeQty,
     removeFromCart,
-    placeOrder,
+    clearCart,
   }
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>

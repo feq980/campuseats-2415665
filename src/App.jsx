@@ -10,6 +10,7 @@ import { AuthProvider } from './context/AuthProvider.jsx'
 import LoginPage from './Pages/LoginPage.jsx'
 import RegisterPage from './Pages/RegisterPage.jsx'
 import ProtectedRoute from './components/ProtectedRoute.jsx'
+import SeedPage from './Pages/SeedPage.jsx'
 
 // App only wires things together: the router, the provider and the route table.
 function App() {
@@ -23,7 +24,7 @@ function App() {
           <Route path="vendor/:id" element={<VendorPage />} />
           <Route path="login" element={<LoginPage />} />
           <Route path="register" element={<RegisterPage />} />
-          {/* Everything inside ProtectedRoute needs a signed-in user */}
+          {import.meta.env.DEV && <Route path="seed" element={<SeedPage />} />}
           <Route element={<ProtectedRoute />}>
             <Route path="cart" element={<CartPage />} />
             <Route path="orders" element={<OrdersPage />} />

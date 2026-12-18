@@ -31,4 +31,11 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - Tool(s): Deepseek
 - What I asked for:  help debugging a white screen after adding AuthProvider and protected routes, creating RegisterPage and finishing the login/logout TODOs.
 - What I kept, changed or rejected, and why: I kept the AuthProvider/useAuth context structure but fixed missing imports in App.jsx and created RegisterPage.jsx with the name field and 3-character validation.
-- it first pointed to a console.log in src/components/main.jsx instead of the real entry point src/main.jsx.
+- One thing the AI got wrong and how I fixed it: it first pointed to a console.log in src/components/main.jsx instead of the real entry point src/main.jsx.
+
+## Week 6
+- Tool(s): Deepseek
+- What I asked for:  help fixing the seed route error and checking the Firestore TODOs.
+- What I kept, changed or rejected, and why: I kept the Firestore services, live hooks, and order components from the lab sheet. Update the Firestore rules so seeding could work.
+- One thing the AI got wrong and how I fixed it: it first pointed to a console.log in src/components/main.jsx instead of the real entry point src/main.jsx.
+
