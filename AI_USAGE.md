@@ -39,3 +39,9 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - What I kept, changed or rejected, and why: I kept the Firestore services, live hooks, and order components from the lab sheet. Update the Firestore rules so seeding could work.
 - One thing the AI got wrong and how I fixed it: it first pointed to a console.log in src/components/main.jsx instead of the real entry point src/main.jsx.
 
+## Week 7
+- Tool(s): Deepseek
+- What I asked for:  help fixing missing imports and the Firestore order security rules.
+- What I kept, changed or rejected, and why: I kept the role routes, vendor dashboard, and rules from the lab sheet. I fixed the /seed route in App.jsx and created useSubscription.js.
+- One thing the AI got wrong and how I fixed it: the AI told me to wrap the seed route in `{import.meta.env.DEV && ...}` inside `<Routes>`, which caused an error. I fixed it by putting the route directly inside `<Routes>`.
+
