@@ -45,3 +45,9 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - What I kept, changed or rejected, and why: I kept the role routes, vendor dashboard, and rules from the lab sheet. I fixed the /seed route in App.jsx and created useSubscription.js.
 - One thing the AI got wrong and how I fixed it: the AI told me to wrap the seed route in `{import.meta.env.DEV && ...}` inside `<Routes>`, which caused an error. I fixed it by putting the route directly inside `<Routes>`.
 
+## Week 8
+- Tool(s): Deepseek
+- What I asked for: help with Vitest setup, test TODOs, and Firebase Hosting deploy. 
+- What I kept, changed or rejected, and why: I kept the performance and test code from the lab sheet. I fixed CheckoutForm to use validateCheckout and redeployed after rebuilding.
+- One thing the AI got wrong and how I fixed it: the AI said the deploy was done, but it still showed the welcome page because dist was missing files. I fixed it by running npm run build and deploying again.
+

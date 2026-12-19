@@ -1,20 +1,22 @@
 import { BrowserRouter, Routes, Route } from 'react-router'
 import {CartProvider} from './context/CartProvider.jsx'
+import { AuthProvider } from './context/AuthProvider.jsx'
+import { lazy } from 'react'
 import Layout from './components/Layout.jsx'
 import HomePage from './pages/HomePage.jsx'
 import VendorPage from './pages/VendorPage.jsx'
 import CartPage from './pages/CartPage.jsx'
 import OrdersPage from './pages/OrdersPage.jsx'
 import NotFoundPage from './pages/NotFoundPage.jsx'
-import { AuthProvider } from './context/AuthProvider.jsx'
 import LoginPage from './Pages/LoginPage.jsx'
 import RegisterPage from './Pages/RegisterPage.jsx'
 import ProtectedRoute from './components/ProtectedRoute.jsx'
-import SeedPage from './Pages/SeedPage.jsx'
 import BecomeVendorPage from './Pages/BecomeVendorPage.jsx'
-import AdminPage from './Pages/AdminPage.jsx'
-import DashboardPage from './Pages/DashboardPage.jsx'
 import RoleRoute from './components/RoleRoute.jsx'
+
+const DashboardPage = lazy(() => import('./Pages/DashboardPage.jsx'))
+const AdminPage = lazy(() => import('./Pages/AdminPage.jsx'))
+const SeedPage = lazy(() => import('./Pages/SeedPage.jsx'))
 
 // App only wires things together: the router, the provider and the route table.
 function App() {

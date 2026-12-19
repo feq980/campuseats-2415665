@@ -1,21 +1,8 @@
 // src/components/CheckoutForm.jsx
 import { useState } from 'react'
+import { validateCheckout } from '../validation.js'
 
 const MAHALLAHS = ['Ali', 'Aminah', 'Faruq', 'Asiah', 'Bilal', 'Hafsa', 'Uthman', 'Zubair']
-
-function validate(values) {
-  const errors = {}
-  if (values.name.trim().length < 3) {
-    errors.name = 'Enter your name (at least 3 characters).'
-  }
-  if (!values.mahallah) {
-    errors.mahallah = 'Choose your mahallah.'
-  }
-  if (!values.pickupTime || values.pickupTime < '07:00' || values.pickupTime > '22:00') {
-    errors.pickupTime = 'Choose a pickup time between 07:00 and 22:00.'
-  }
-  return errors
-}
 
 function CheckoutForm({ onPlaceOrder }) {
   const [values, setValues] = useState({ name: '', mahallah: '', pickupTime: '' })
@@ -28,7 +15,7 @@ function CheckoutForm({ onPlaceOrder }) {
 
   function handleSubmit(event) {
     event.preventDefault()
-    const found = validate(values)
+    const found = validateCheckout(values)
     setErrors(found)
     
     // If found has no keys, the form is valid
